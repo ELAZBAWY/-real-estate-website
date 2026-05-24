@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Raleway:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #F8F5F0;
+  --color-surface: #FFFFFF;
+  --color-border: #E5DDD0;
+  --color-gold: #C9A84C;
+  --color-gold-light: #E2C97E;
+  --color-heading: #1A1A1A;
+  --color-text: #555555;
+  --color-muted: #555555;
+  --color-footer: #F0EBE3;
+  --color-marble: #F0EBE3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-heading);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.hero-marble {
+  background:
+    radial-gradient(circle at 18% 18%, rgba(201, 168, 76, 0.18), transparent 28%),
+    radial-gradient(circle at 82% 8%, rgba(226, 201, 126, 0.16), transparent 25%),
+    linear-gradient(135deg, rgba(248, 245, 240, 0.96), rgba(255, 255, 255, 0.96)),
+    url("/textures/marble.svg");
+  background-size: 140% 140%, 120% 120%, cover, 420px 420px;
+  animation: marbleShift 18s ease-in-out infinite alternate;
+}
+
+.surface-marble {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(240, 235, 227, 0.92)),
+    url("/textures/marble.svg");
+  background-size: cover, 360px 360px;
+}
+
+.gold-focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(201, 168, 76, 0.35);
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: #F8F5F0;
+  font-family: "Raleway", sans-serif;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #FFFFFF;
+  color: #1A1A1A;
+  border: 1px solid #E5DDD0;
+  border-radius: 2px;
+}
+
+.leaflet-control-zoom a {
+  background: #FFFFFF !important;
+  color: #C9A84C !important;
+  border-color: #E5DDD0 !important;
+}
+
+@keyframes marbleShift {
+  from {
+    background-position: 0% 0%, 100% 0%, center, center;
+  }
+  to {
+    background-position: 100% 100%, 0% 100%, center, 60px 80px;
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "app\\map\\page.tsx -> @/components/map/ProjectsMap": {
+    "id": 1299,
+    "files": [
+      "static/chunks/d0deef33.bd75b11a952a2d3d.js",
+      "static/chunks/137-4182035b38e72492.js",
+      "static/chunks/648-2a49595c0be80884.js",
+      "static/chunks/299.6c9440049d821903.js",
+      "static/chunks/678.e068929e9f2c494b.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/map/ProjectsMap": {
+    "id": 1299,
+    "files": [
+      "static/chunks/d0deef33.bd75b11a952a2d3d.js",
+      "static/chunks/299.6c9440049d821903.js"
+    ]
+  },
+  "components\\properties\\PropertyDetail.tsx -> @/components/map/ProjectsMap": {
+    "id": 1299,
+    "files": [
+      "static/chunks/d0deef33.bd75b11a952a2d3d.js",
+      "static/chunks/299.6c9440049d821903.js",
+      "static/chunks/630.8c93a6b6cd29c826.js"
+    ]
+  }
+}
